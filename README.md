@@ -1,4 +1,4 @@
-# Hi, I'm Parsifal Fam. 👋
+# Hi, I'm Parsifal Fan. 👋
 
 🎓 Computer Science & Artificial Intelligence student at **University of Nottingham Ningbo China**
 
