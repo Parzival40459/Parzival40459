@@ -79,7 +79,7 @@ I hope to explore how artificial intelligence can enhance music creation, audio 
 # 🚀 Projects
 
 
-## 🎵 A Penny Strawberry Field
+## 🎵 Strawberry Field 41 Penny
 
 **Independent Post-rock Music Project**
 
@@ -95,8 +95,8 @@ Responsibilities:
 - Digital music distribution
 
 Platforms:
-- NetEase Cloud Music
-- Spotify
+- NetEase Cloud Music https://music.163.com/#/artist?id=96704054
+- Spotify https://open.spotify.com/artist/6wCdIfvmnVTyZzENmkglED
 
 Experience:
 - 10+ live performances
@@ -202,10 +202,7 @@ Relevant Coursework:
 # 📫 Contact
 
 Email:
-your_email@example.com
-
-LinkedIn:
-your_linkedin
+scyyf6@nottingham.edu.cn
 
 Portfolio:
 coming soon
