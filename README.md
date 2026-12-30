@@ -1,10 +1,10 @@
-# Hi, I'm Parsifal Fan. 👋
+# Hi, I'm Parsifal Fan. 
 
-🎓 Computer Science & Artificial Intelligence student at **University of Nottingham Ningbo China**
+Computer Science & Artificial Intelligence student at **University of Nottingham Ningbo China**
 
-🎵 Exploring the intersection of **Artificial Intelligence and Music Technology**
+Exploring the intersection of **Artificial Intelligence and Music Technology**
 
-💻 Interested in:
+Interested in:
 - Music AI
 - Generative AI
 - Audio Processing
@@ -27,7 +27,7 @@ I hope to explore how artificial intelligence can enhance music creation, audio 
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 ### Programming Languages
 
@@ -76,10 +76,10 @@ I hope to explore how artificial intelligence can enhance music creation, audio 
 
 ---
 
-# 🚀 Projects
+# Projects
 
 
-## 🎵 Strawberry Field 41 Penny
+## Strawberry Field 41 Penny
 
 **Independent Post-rock Music Project**
 
@@ -104,7 +104,7 @@ Experience:
 
 ---
 
-## 🤖 AI Music & Audio Exploration
+## AI Music & Audio Exploration
 
 Exploring applications of AI in music production.
 
@@ -139,7 +139,7 @@ Technologies:
 
 ---
 
-## 🎶 Music Playlist Management System
+## Music Playlist Management System
 
 **Python | SQL**
 
@@ -158,7 +158,7 @@ Responsibilities:
 
 ---
 
-# 🎸 Music Background
+# Music Background
 
 ## President of Modern Music Association
 
@@ -176,7 +176,7 @@ Responsibilities:
 
 ---
 
-# 📚 Education
+# Education
 
 **University of Nottingham Ningbo China**
 
@@ -184,7 +184,7 @@ BSc Computer Science with Artificial Intelligence
 
 2024 - 2028
 
-GPA: 4.0 / 4.0
+GPA: 3.8 / 4.0
 
 
 Relevant Coursework:
@@ -209,5 +209,3 @@ coming soon
 
 
 ---
-
-⭐ Interested in AI, music technology and creative computing.
